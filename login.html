@@ -26,8 +26,12 @@
             </button>
         </div>
         <div class="btn">
-            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
-            <input type="search" placeholder="search">
+            <input type="checkbox" id="search-toggle" class="toggle">
+            <label for="search-toggle" class="logo"><i class="fa-solid fa-magnifying-glass"></i></label>
+            
+            <form class="search" role="search">
+                <input type="search" name="q" placeholder="Search..." aria-label="Хайх">
+            </form>
             <button class="login">
                 <a href="#">LOGIN</a>
             </button>

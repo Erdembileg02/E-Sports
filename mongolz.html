@@ -1,188 +1,277 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="mn">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="mongolz.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-    <title>Document</title>
+    <title>The MongolZ</title>
 </head>
+
 <body>
     <header class="header">
         <div class="logo">
             <button>
-                <a href="#"><h2>4 <span><i class="fa-solid fa-eye"></i></span> 4 N <span><i class="fa-solid fa-eye"></i></span> T</h2></a>
+                <a href="#">
+                    <h2>4 <span><i class="fa-solid fa-eye"></i></span> 4 N <span><i class="fa-solid fa-eye"></i></span> T
+                    </h2>
+                </a>
             </button>
         </div>
         <div class="selections">
             <button>
-                <a href="#"><h2>HOME</h2></a>
+                <a href="#">
+                    <h2>HOME</h2>
+                </a>
             </button>
             <button>
-                <a href="#"><h2>TEAMS & PLAYERS</h2></a>
+                <a href="mongolz.html">
+                    <h2>TEAMS & PLAYERS</h2>
+                </a>
             </button>
             <button>
-                <a href="#"><h2>TOURNAMENT</h2></a>
+                <a href="#">
+                    <h2>TOURNAMENT</h2>
+                </a>
             </button>
         </div>
         <div class="btn">
-            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
-            <input type="search" placeholder="search">
+            <input type="checkbox" id="search-toggle" class="toggle">
+            <label for="search-toggle" class="logo"><i class="fa-solid fa-magnifying-glass"></i></label>
+    
+            <form class="search" role="search">
+                <input type="search" name="q" placeholder="Search..." aria-label="Хайх">
+            </form>
             <button class="login">
-                <a href="login.html">LOGIN</a>
+                <a href="#">LOGIN</a>
             </button>
         </div>
     </header>
-    <main>  
+    <main>
         <div class="main-photo">
-            <img src="The_Mongolz_IEM_Beijing_2026_c7d010933c.jpg">
+            <img src="The_Mongolz_IEM_Beijing_2026_c7d010933c.jpg" alt="The MongolZ">
         </div>
-        <br>
         <div class="team">
             <div class="team-logo">
-                <img src="668981877_1602026315263164_8910772825978610023_n.jpg">
+                <img src="668981877_1602026315263164_8910772825978610023_n.jpg" alt="The MongolZ logo">
             </div>
             <div class="name">
                 <h1>THE MONGOLZ</h1>
-                <br>
                 <p>Монголын CS2 баг. 2025 оны Esports World Cup-ын аварга.</p>
-                <br>
                 <span>cs2-монгол</span>
             </div>
         </div>
-        <br>
+
         <div class="yrunhii">
-            <span>
-            </span>
-            <h2>yrunhii medeelel</h2>
+            <span></span>
+            <h2>Ерөнхий мэдээлэл</h2>
         </div>
-        <br>
         <div class="tailbar">
             <div class="vvssen">
                 <h2>2013</h2>
-                <h3>baiguulagdsn</h3>
+                <h3>Байгуулагдсан</h3>
             </div>
             <div class="cansaa">
                 <h2>#10</h2>
-                <h3>HLTV cansaa</h3>
+                <h3>HLTV чансаа</h3>
             </div>
             <div class="temtseen">
                 <h2>87</h2>
-                <h3>cs2 temtseen</h3>
+                <h3>cs2 тэмцээн</h3>
             </div>
             <div class="shagnal">
                 <h2>$2.829.537</h2>
-                <h3>niit shagnal</h3>
+                <h3>Нийт шагнал</h3>
             </div>
         </div>
-        <br>
+
         <div class="toglogcid">
-            <span>
-            </span>
+            <span></span>
             <h2>players</h2>
         </div>
-        <br>
         <div class="players">
-            <div class="blitz">
-                <img src="bLitz-CS2-Settings.webp">
+            <div class="blitz" tabindex="0" role="button" data-name="BLITZ" data-role="IGL" data-img="bLitz-CS2-Settings.webp"
+                data-desc="Багийн удирдагч (IGL). Тактик, тоглолтын төлөвлөгөөг гаргаж, багыг ахалдаг.">
+                <img src="bLitz-CS2-Settings.webp" alt="bLitz">
                 <h2>BLITZ</h2>
                 <p>IGL</p>
             </div>
-            <div class="910">
-                <img src="images (1).png">
+            <div class="910" tabindex="0" role="button" data-name="910" data-role="AWPer" data-img="images (1).png"
+                data-desc="AWP буугаар бууддаг тоглогч.">
+                <img src="images (1).png" alt="910">
                 <h2>910</h2>
                 <p>AWPer</p>
             </div>
-            <div class="techno">
-                <img src="Techno4K-CS2-Settings.webp">
+            <div class="techno" tabindex="0" role="button" data-name="TECHNO4K" data-role="Rifler"
+                data-img="Techno4K-CS2-Settings.webp" data-desc="Гол буугаар ойр зайнд тоглодог тоглогч.">
+                <img src="Techno4K-CS2-Settings.webp" alt="Techno4K">
                 <h2>TECHNO4K</h2>
                 <p>Rifler</p>
             </div>
-            <div class="robra">
-                <img src="image.webp">
+            <div class="robra" tabindex="0" role="button" data-name="Cobrazerra" data-role="Rifler" data-img="image.webp"
+                data-desc="Гол буугаар ойр зайнд тоглодог тоглогч.">
+                <img src="image.webp" alt="Cobrazerra">
                 <h2>Cobrazerra</h2>
                 <p>Rifler</p>
             </div>
-            <div class="nin9">
-                <img src="ueZwxEJvhVhKBM3TB-rUDL.png">
+            <div class="nin9" tabindex="0" role="button" data-name="Nin9" data-role="Rifler"
+                data-img="ueZwxEJvhVhKBM3TB-rUDL.png" data-desc="Гол буугаар ойр зайнд тоглодог тоглогч.">
+                <img src="ueZwxEJvhVhKBM3TB-rUDL.png" alt="Nin9">
                 <h2>Nin9</h2>
                 <p>Rifler</p>
             </div>
         </div>
-        <br>
         <div class="all">
-            <div class="amjilt">
-                <span>
-                </span>
-                <h2>amjilt</h2>
-            </div>
-            <br>
-            <div class="bair">
-                <div>
-                    <h2>IEM beijing 2026</h2>
-                    <h3>2-байр</h3>
+            <div class="all-left">
+                <div class="amjilt">
+                    <span></span>
+                    <h2>Амжилт</h2>
                 </div>
-                <br>
-                <div>
-                    <h2>Esports World Cup 2025</h2>
-                    <h3>1-р байр</h3>
-                </div>
-                <br>
-                <div>
-                    <h2>Austin Major 2025</h2>
-                    <h3>2-р байр</h3>
+                <div class="bair">
+                    <div>
+                        <h2>IEM beijing 2026</h2>
+                        <h3>2-р байр</h3>
+                    </div>
+                    <div>
+                        <h2>Esports World Cup 2025</h2>
+                        <h3>1-р байр</h3>
+                    </div>
+                    <div>
+                        <h2>Austin Major 2025</h2>
+                        <h3>2-р байр</h3>
+                    </div>
                 </div>
             </div>
-            <div class="high">
-                <span></span>
-                <h2>highlight</h2>
-            </div>
-            <div class="highlight">
-                <button>
-                    <a href="https://www.youtube.com/watch?v=aRu7CtFyYzw">
-                        <img src="Screenshot 2026-12-13 191628.png">
-                        <h2>The MongolZ - HIGHLIGHT</h2>
-                    </a>
-                </button>
+
+            <div class="all-right">
+                <div class="high">
+                    <span></span>
+                    <h2>highlight</h2>
+                </div>
+                <div class="highlight">
+                    <button>
+                        <a href="https://www.youtube.com/watch?v=aRu7CtFyYzw">
+                            <span class="thumb">
+                                <img src="Screenshot 2026-12-13 191628.png" alt="The MongolZ highlight">
+                                <span class="play"><i class="fa-solid fa-play"></i></span>
+                            </span>
+                            <h2>The MongolZ - HIGHLIGHT</h2>
+                        </a>
+                    </button>
+                </div>
             </div>
         </div>
     </main>
-    <br><br>
     <footer>
-        <div class="con">
-            <h2>4 <span>0</span> 4 N <span>O</span> T</h2>
-            <br>
-            <div class="icon">
-                <button>
-                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                </button>
-                <button>
-                    <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
-                </button>
-                <button>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                </button>
-                <button>
-                    <a href="#"><i class="fa-brands fa-discord"></i></a>
-                </button>
+        <img class="footer-bg" src="Bope_1920х1080.jpg">
+        <div class="footer-inner">
+            <div class="con">
+                <h2>4 <span>0</span> 4 N <span>O</span> T</h2>
+                <div class="icon">
+                    <button>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                    </button>
+                </div>
+            </div>
+            <div class="links">
+                <div class="first">
+                    <a href="#">QUICK LINKS</a>
+                    <a href="#">HOME</a>
+                    <a href="#">TOURNAMENT</a>
+                    <a href="#">TEAM&PLAYERS</a>
+                </div>
+                <div class="second">
+                    <a href="#">SUPPORT</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">CONTACT</a>
+                    <a href="#">TERMS</a>
+                    <a href="#">PRIVACY</a>
+                </div>
             </div>
         </div>
-        <div class="links">
-            <div class="first">
-                <a href="#">QUICK LINKS</a>
-                <a href="#">HOME</a>
-                <a href="#">TOURNAMENT</a>
-                <a href="#">TEAM&PLAYERS</a>
-            </div>
-            <div class="second">
-                <a href="#">SUPPORT</a>
-                <a href="#">FAQ</a>
-                <a href="#">CONTACT</a>
-                <a href="#">TERMS</a>
-                <a href="#">PRIVACY</a>
-            </div>
-        </div>
-        <img src="Bope_1920х1080.jpg">
     </footer>
+    <div class="player-modal" id="playerModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="pmName">
+        <div class="pm-card">
+            <button class="pm-close" type="button" aria-label="Хаах"><i class="fa-solid fa-xmark"></i></button>
+            <div class="pm-photo">
+                <img id="pmImg" src="" alt="">
+            </div>
+            <div class="pm-body">
+                <span class="pm-role" id="pmRole"></span>
+                <h2 id="pmName"></h2>
+                <p id="pmDesc"></p>
+                <dl class="pm-list">
+                    <div>
+                        <dt>Баг</dt>
+                        <dd>The MongolZ</dd>
+                    </div>
+                    <div>
+                        <dt>Тоглодог</dt>
+                        <dd>Counter-Strike 2</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        (function () {
+            var modal = document.getElementById('playerModal');
+            var pmImg = document.getElementById('pmImg');
+            var pmName = document.getElementById('pmName');
+            var pmRole = document.getElementById('pmRole');
+            var pmDesc = document.getElementById('pmDesc');
+
+            function openProfile(card) {
+                pmImg.src = card.dataset.img;
+                pmImg.alt = card.dataset.name;
+                pmName.textContent = card.dataset.name;
+                pmRole.textContent = card.dataset.role;
+                pmDesc.textContent = card.dataset.desc;
+                modal.classList.add('is-open');
+                modal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                modal.querySelector('.pm-close').focus();
+            }
+
+            function closeProfile() {
+                modal.classList.remove('is-open');
+                modal.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            document.querySelectorAll('.players > div').forEach(function (card) {
+                card.addEventListener('click', function () { openProfile(card); });
+                card.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        openProfile(card);
+                    }
+                });
+            });
+
+            modal.querySelector('.pm-close').addEventListener('click', closeProfile);
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) closeProfile();
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeProfile();
+            });
+        })();
+    </script>
 </body>
 </html>

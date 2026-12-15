@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("photo_2026-12-14_10-02-23.jpg");
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+    padding: 0 30px;
+    position: absolute;
+}
+
+.logo {
+    margin-top: 20px;
+}
+
+.logo button {
+    background: none;
+    border: none;
+}
+
+.logo span {
+    color: red;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+.logo button:hover {
+    color: red;
+    text-shadow: 0 0 10px rgba(255, 58, 58, 0.828),
+        0 0 24px rgba(255, 58, 58, 0.35);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.main img {
+    width: 100%;
+    height: auto;
+}
+
+.navbar a:hover {
+    color: rgb(255, 0, 0);
+}
+
+.tomdiv {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+}
+
+.Search {
+    position: absolute;
+    right: 100%;
+    margin-right: 15px;
+    width: 170px;
+    height: 35px;
+    margin-top: 20px;
+}
+
+.search-icon {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 2;
+    transition: 0.4s ease;
+}
+
+#search-toggle {
+    display: none;
+}
+
+.search-input {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    opacity: 0;
+    padding: 8px 0;
+    border: 1px solid red;
+    border-radius: 20px;
+    background: none;
+    color: white;
+    outline: none;
+    transition: 0.4s ease;
+}
+
+#search-toggle:checked~.search-icon {
+    right: 140px;
+}
+
+#search-toggle:checked~.search-input {
+    width: 125px;
+    opacity: 1;
+    padding: 8px 10px;
+}
+
+.login {
+    text-decoration: none;
+    background: red;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.login-btn:hover {
+    background: darkred;
+    transform: scale(1.05);
+}
+
+
+
+.main {
+    width: 100%;
+    padding: 160px 0 144px;
+}
+
+.games {
+    width: 74%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.game-card {
+    width: 180px;
+    height: 180px;
+    background-color: #1a1a1a;
+    border: 3px solid black;
+    border-radius: 22px;
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: red;
+}
+
+.ranking {
+    width: 74%;
+    margin: 58px auto 0;
+    color: white;
+}
+
+.ranking-title {
+    font-size: 27px;
+    margin-bottom: 36px;
+    font-weight: 700;
+}
+
+.ranking-title span {
+    color: red;
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.team {
+    width: 100%;
+    height: 91px;
+    background: #873638;
+    border-radius: 17px;
+
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    gap: 32px;
+
+    transition: 0.3s;
+}
+
+.team:hover {
+    background: #a94346;
+    transform: scale(1.01);
+}
+
+.team h3 {
+    font-size: 23px;
+    min-width: 50px;
+}
+
+.team-logo {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.team-info h4 {
+    font-size: 21px;
+}
+
+.team-info h4 span {
+    font-size: 17px;
+    font-weight: 400;
+    color: #ddd;
+}
+
+.team-info p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #a8a8a8;
+    margin-top: 4px;
+}
+
+footer {
+    position: relative;
+    overflow: hidden;
+    margin-top: 64px;
+    border-top: 1px solid var(--line-soft);
+    /* Бүрэн өнгөтэй: main-ийн зураг энд орохгүй */
+    background-color: var(--bg);
+}
+
+.footer-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+  
+}
+
+
+
+
+.footer-inner {
+    position: relative;
+    z-index: 2;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 56px 24px 34px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 32px;
+}
+
+.con h2 {
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+}
+
+.con span {
+    color: red;
+}
+
+.icon {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.icon button {
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.icon a {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    color: #e9e9ee;
+    font-size: 14px;
+    transition: 0.18s;
+}
+
+.icon a:hover {
+    background: white;
+    border-color: white;
+    color: #1a1305;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.first,
+.second {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links a {
+    font-size: 13.5px;
+    color: #d2d2db;
+    transition: color 0.18s;
+}
+
+.first a:first-child,
+.second a:first-child {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.links a:hover {
+    color: red;
+}

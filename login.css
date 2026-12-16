@@ -287,6 +287,7 @@
 .check {
     text-align: center;
     color: white;
+    accent-color: red;
 }
 
 .check span {

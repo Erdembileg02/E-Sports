@@ -152,19 +152,44 @@
 .main-photo {
     position: relative;
     overflow: hidden;
-}
-
-.main-photo img {
-    display: block;
-    width: 100%;
     height: 711px;
-    transform-origin: 25% 50%;
-    animation: zoom 12s ease-in-out infinite alternate;
+    background: #08080a;
 }
 
-@keyframes zoom {
-    to {
-        transform: scale(1.08);
+.background-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    animation: slide-fade 15s infinite;
+}
+
+.slide-one {
+    background-image: url("471095.jpg");
+    animation-delay: 0s;
+}
+
+.slide-two {
+    background-image: url("1253479.jpg");
+    animation-delay: -10s;
+}
+
+.slide-three {
+    background-image: url("1293087.jpg");
+    animation-delay: -5s;
+}
+
+@keyframes slide-fade {
+    0%, 30% {
+        opacity: 1;
+    }
+
+    33.333%, 97% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
     }
 }
 
@@ -209,17 +234,19 @@
 
 .main-function {
     position: absolute;
-    top: 50%;
-    left: 68%;
-    transform: translate(-0%, -50%);
-    margin: 0;
+    top: 65%;
+    left: 81%;
+    transform: translate(-50%, -50%);
+    width: 320px;
+    padding: 12px 18px;
+
     border: 1px solid red;
-    position: absolute;
-    background:
-        radial-gradient(circle at 0% 65%, rgba(180, 20, 20, 0.35), transparent 45%),
-            linear-gradient(180deg, #0d0607 0%, #230709 45%, #4f0b0d 100%);
     border-radius: 10px;
-    padding: 20px;
+
+    background:
+        radial-gradient(circle at 0% 65%,
+        rgba(180, 20, 20, 0.35), transparent 45%),
+        linear-gradient(180deg, #0d0607, #230709, #4f0b0d);
 }
 
 .main-function div {
@@ -229,6 +256,7 @@
 
 .tses {
     text-align: center;
+    margin-bottom: 15px;
 }
 
 .tses h3 {
@@ -239,106 +267,145 @@
     color: white;
 }
 
-.email {
-    text-align: center;
-}
-
-.email h3 {
-    color: white;
-    position: relative;
-    left: -45px;
-}
-
-.email input {
-    color: white;
-    background: none;
-    border: 1px solid white;
-    border-radius: 10px;
-}
-
-.email ::placeholder {
-    position: relative;
-    left: 5px;
-}
-
+.email,
 .pass {
-    text-align: center;
+    margin: 12px 0;
 }
 
+.email h3,
 .pass h3 {
     color: white;
-    position: relative;
-    left: -30px;
+    font-size: 19px;
+    margin-bottom: 5px;
 }
 
-.pass input {
+.email i,
+.pass i {
+    margin-right: 12px;
     color: white;
-    background: none;
-    border: 1px solid white;
-    border-radius: 10px;
-    align-items: center;
 }
-.pass ::placeholder {
-    position: relative;
-    top: 3px;
-    left: 5px;
+
+.email input,
+.pass input {
+    display: block;
+    width: 100%;
+    padding: 0 18px;
+    height: 36px;
+
+    background: #100e10;
+    border: 1px solid #777;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.email input:focus,
+.pass input:focus {
+    outline: none;
+    border-color: #ff2020;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.3);
 }
 
 .check {
-    text-align: center;
-    color: white;
-    accent-color: red;
+    margin-top:0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+.check input {
+    accent-color: #ff1717;
+    width: 17px;
+    height: 17px;
+    vertical-align: middle;
+    cursor: pointer;
 }
 
 .check span {
-    color: red;
+    color: #ff3030;
+    cursor: pointer;
 }
 
 .registration {
     text-align: center;
+    margin: 15px 0;
+}
+.registration button {
+    width: 80%;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #ff3535, #c90000);
+    box-shadow: 0 0 18px rgba(255, 0, 0, 0.25);
+    padding: 9px 15px;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.registration button {
-    background-color: rgb(255, 0, 0);
-    border-radius: 10px;
-    border: none;
-    padding: 5px;
+.registration button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
 }
 
 .registration a {
     text-decoration: none;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    font-weight: bold;
 }
-
 .google {
     text-align: center;
 }
 
-.google a {
-    color: white;
-    text-decoration: none;
+.google button {
+    width: 75%;
+    background: #242124;
+    border: 1px solid #555;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 9px;
 }
 
-.google button {
-    border: 1px solid rgb(88, 88, 88);
-    background-color: rgb(88, 88, 88);
-    border-radius: 10px;
-    padding: 5px;
+.google button:hover {
+    background: #333;
+    border-color: #ff3030;
+    transform: translateY(-2px);
+}
+
+.google a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
 }
 
 .google img {
-    width: 15px;
-    height: auto;
-    margin-right: 8px;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
 }
+
 
 .or {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 18px;
+    margin: 25px 0;
     color: white;
-    gap: 5px;
+    margin:0;
 }
 
 .or hr {
-    width: 60px;
+    width: 35%;
+    border: none;
+    height: 1px;
+    background: #ff2929;
 }

@@ -409,3 +409,82 @@
     height: 1px;
     background: #ff2929;
 }
+
+@media screen {
+    
+}
+
+
+/* tablet */
+@media (max-width: 992px) {
+    .header { 
+        flex-wrap: wrap; 
+        padding: 10px 20px; 
+    }
+
+    .logo,
+    .btn .login,
+    .toggle:checked~.search { 
+        margin-top: 0; 
+    }
+
+    .selections { 
+        order: 3; 
+        width: 100%; 
+        justify-content: center; 
+        margin-top: 8px; 
+    }
+
+    .main-photo { 
+        height: 100vh; 
+        min-height: 720px; 
+    }
+
+    .main-function { 
+        left: 50%; 
+        top: 55%; 
+    }
+}
+
+@media (max-width: 600px) {
+    .header { 
+        padding: 8px 14px; 
+    }
+    
+    .logo h2 { 
+        font-size: 17px; 
+    }
+
+    .selections { 
+        gap: 16px; 
+    }
+
+    .selections h2 { 
+        font-size: 13px; 
+    }
+
+    .toggle:checked~.search { 
+        width: 150px;
+     
+    }
+
+    .main-photo { 
+        min-height: 760px; 
+    }
+
+    .main-function { 
+        top: calc(50% + 45px); 
+        width: calc(100% - 32px); 
+        max-width: 340px; 
+    }
+
+    .email input,
+    .pass input { 
+        font-size: 16px; 
+    }
+
+    .registration button,
+    .google button { 
+        width: 100%; 
+    }
+}

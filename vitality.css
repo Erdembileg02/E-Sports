@@ -768,52 +768,127 @@ footer {
 }
 
 /* ---------------- Responsive ---------------- */
-@media (max-width: 960px) {
-    .selections {
-        display: none;
+/* tablet */
+@media (max-width: 992px) {
+    .header { 
+        flex-wrap: wrap; 
+        padding: 10px 20px; 
     }
 
-    .tailbar {
-        grid-template-columns: repeat(2, 1fr);
+    .logo { 
+        margin-top: 0; 
     }
 
-    .players {
-        grid-template-columns: repeat(3, 1fr);
+    .btn .login { 
+        margin-top: 0; 
     }
 
-    .all {
-        grid-template-columns: 1fr;
+    .toggle:checked~.search { 
+        margin-top: 0; 
+        width: 200px; 
     }
 
-    .footer-inner {
-        grid-template-columns: 1fr;
+    .selections { 
+        order: 3; 
+        width: 100%; 
+        justify-content: center; 
+        margin-top: 8px; 
+    }
+
+    main::before { 
+        top: -96px; 
+    }
+
+    .tailbar { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    .players { 
+        grid-template-columns: repeat(3, 1fr); 
+    }
+
+    .all { 
+        grid-template-columns: 1fr; 
+    }
+
+    .footer-inner { 
+        grid-template-columns: 1fr; 
     }
 }
 
-@media (max-width: 560px) {
-    main {
-        padding-left: 16px;
-        padding-right: 16px;
+@media (max-width: 600px) {
+    .header { 
+        padding: 8px 14px; 
     }
 
-    .main-photo img {
-        height: 260px;
+    .logo h2 { 
+        font-size: 17px; 
     }
 
-    .team {
-        flex-direction: column;
-        margin-top: -40px;
-        padding: 20px;
-        text-align: center;
+    .selections { 
+        gap: 16px; 
     }
 
-    .players {
-        grid-template-columns: repeat(2, 1fr);
+    .selections h2 { 
+        font-size: 13px; 
     }
 
-    .bair div {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
+    .btn .login { 
+        padding: 7px 18px; 
+        font-size: 13px; 
+    }
+
+    .toggle:checked~.search { 
+        width: 140px; 
+    }
+
+    main { 
+        padding: 14px 14px 0; 
+    }
+
+    .main-photo img { 
+        height: 200px; 
+    }
+
+    .team { 
+        flex-direction: column; 
+        margin-top: -40px; 
+        text-align: center; 
+    }
+    
+    .name h1 { 
+        font-size: 22px; 
+    }
+
+    .tailbar h2 { 
+        font-size: 21px; 
+    }
+
+    .players { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    .players>div:last-child:nth-child(odd) { 
+        grid-column: 1 / -1; 
+        justify-self: center; 
+        width: calc(50% - 7px); 
+    }
+
+    .bair div { 
+        flex-direction: column; 
+        align-items: flex-start; 
+        gap: 8px; 
+    }
+
+    .links { 
+        gap: 16px; 
+    }
+
+    .pm-photo { 
+        height: 200px; 
+    }
+
+    .pm-body { 
+        padding: 16px; 
     }
 }

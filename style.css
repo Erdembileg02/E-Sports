@@ -558,3 +558,153 @@ header {
     background: darkred;
     transform: scale(1.05);
 }
+
+
+/* tablet */
+@media (max-width: 992px) {
+  header { 
+    height: auto; 
+    flex-wrap: wrap; 
+    padding: 12px 20px; 
+  }
+
+  .navbar { 
+    order: 3; 
+    width: 100%; 
+    justify-content: center; 
+  }
+
+  .navbar a { 
+    white-space: 
+    nowrap; 
+  }
+
+  .hero,
+  .slide { 
+    min-height: 820px; 
+  }
+
+  .slide { 
+    padding: 130px 30px 270px; 
+  }
+
+  h1 { 
+    font-size: 44px; 
+  }
+
+  .row { 
+    left: 30px; 
+    right: 30px; 
+    width: auto; 
+    bottom: 50px; 
+  }
+
+  .row label { 
+    min-height: 180px; 
+  }
+
+  .dots { 
+    left: 30px; 
+    bottom: 20px; 
+  }
+
+  .event { 
+    height: 240px; 
+  }
+}
+
+@media (max-width: 600px) {
+  header { 
+    padding: 10px 14px; 
+  }
+
+  .navbar { 
+    gap: 12px; 
+  }
+
+  .navbar a { 
+    font-size: 12px; 
+  }
+
+  .Search { 
+    width: 150px; 
+  }
+
+  #search-toggle:checked ~ .search-icon { 
+    right: 120px; 
+  }
+
+  #search-toggle:checked ~ .search-input { 
+    width: 100px; 
+  }
+
+  .hero::after { 
+    content: ""; 
+    position: absolute; 
+    inset: 0; z-index: 0; 
+    background: linear-gradient(180deg, rgba(8,6,7,0.55), rgba(8,6,7,0.92)); 
+    pointer-events: none; 
+  }
+
+  .hero,
+  .slide { 
+    min-height: 0; 
+  }
+
+  .slide { 
+    padding: 120px 20px 24px; 
+  }
+
+  h1 { 
+    font-size: 34px; 
+  }
+
+  .desc { 
+    font-size: 14px; 
+  }
+
+  .dots { 
+    position: relative; 
+    left: auto; 
+    bottom: auto; 
+    padding: 0 20px 16px; 
+  }
+
+  .row { 
+    position: relative; 
+    left: auto; 
+    right: auto; 
+    bottom: auto; 
+    width: auto; 
+    padding: 0 20px 28px; 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  .row label { 
+    min-height: 130px; 
+  }
+
+  .event { 
+    width: 92%; 
+    height: 220px; 
+  }
+
+  .event-info h2 { 
+    font-size: 20px; 
+  }
+
+  .mathc-container { 
+    grid-template-columns: 1fr; 
+  }
+
+  footer { 
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+  }
+
+  .footer-links { 
+    gap: 36px; 
+    text-align: left; 
+  }  
+}

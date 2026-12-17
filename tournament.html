@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournament</title>
+    <link rel="stylesheet" href="tournament.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="buurtom">
+        <header>
+            <div class="logo">
+                <button>
+                    <a href="#HOME" >4<span><i class="fa-solid fa-eye"></i></span>4 N<span><i class="fa-solid fa-eye"></i></span>T</a>
+                </button>
+            </div>
+            <nav class="navbar">
+                <a href="#HOME">HOME</a>
+                <a href="#TEAMS & PLAYERS">TEAMS & PLAYERS</a>
+                <a href="#TOURNAMENT">TOURNAMENT</a>
+                <a href="#ABOUT ME">ABOUT ME</a>
+            </nav>
+            <div class="tomdiv">
+                <div class="Search">
+                    <input type="checkbox" id="search-toggle">
+                    <label for="search-toggle" class="search-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                    <input type="text" class="search-input" placeholder="Search..."> 
+                </div>
+                <a href="#LOGIN" class="login">LOGIN</a>
+            </div>
+        </header>
+        <section class="game-slider">
+            <div class="slide active" style="background-image: url('counter 2.jpg')"></div>
+            <div class="slide" style="background-image: url('mlbb hero.jpg')"></div>
+            <div class="slide" style="background-image: url('valorant(2).jpg')"></div>
+            <div class="slide" style="background-image: url('dota2.jpg')"></div>
+            <div class="slider-overlay"></div>
+            <div class="slider-content">
+                <span class="game-category">FEATURED GAME</span>
+                <h1 id="game-title">COUNTER-STRIKE 2</h1>
+                <p id="game-description">
+                    Experience intense tactical battles in the world's
+                    most competitive FPS game.
+                </p>
+                <div class="game-meta">
+                    <span id="game-genre">FPS</span>
+                    <span id="game-mode">5 VS 5</span>
+                    <span id="game-developer">VALVE</span>
+                </div>
+                <a href="#upcoming" class="slider-btn">
+                    Explore Tournaments <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            <button class="slider-arrow prev" id="prev">❮</button>
+            <button class="slider-arrow next" id="next">❯</button>
+            <div class="slider-dots">
+                <button class="dot active" data-index="0"></button>
+                <button class="dot" data-index="1"></button>
+                <button class="dot" data-index="2"></button>
+                <button class="dot" data-index="3"></button>
+            </div>
+
+        </section>
+    </div>
+    <section class="active" id="upcoming">
+        <div class="">
+
+        </div>
+    </section>
+</body>
+</html>

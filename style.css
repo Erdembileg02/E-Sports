@@ -134,6 +134,7 @@ h1 {
 }
 
 .btn {
+  display: inline-block;
   font-family: 'Barlow Condensed', Impact, sans-serif;
   font-size: 19px;
   letter-spacing: 1px;
@@ -141,6 +142,7 @@ h1 {
   padding: 16px 30px;
   cursor: pointer;
   transition: 0.3s;
+  text-decoration: none;
 }
 
 .btn.p {

@@ -17,9 +17,9 @@ html {
 }
 
 body {
-    background-image: url("photo_2026-12-14_10-02-23.jpg");
+    background-image: url("teams%26players.jpg");
     background-color: black;
-    background-size: cover;
+    background-size: 100% 100vh;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -232,18 +232,28 @@ header {
 }
 
 /* TEAM */
-
+.team a {
+    width: 100%;
+    min-height: 91px;
+    background: #5a2526;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    gap: 32px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+}
 .team {
     width: 100%;
     min-height: 91px;
     background: #542b2b;
     border-radius: 17px;
-
     display: flex;
     align-items: center;
     padding: 0 32px;
     gap: 32px;
-
     transition: 0.3s;
 }
 
@@ -252,14 +262,10 @@ header {
     transform: scale(1.01);
 }
 
-/* TEAM NUMBER */
-
 .team h3 {
     font-size: 23px;
     min-width: 50px;
 }
-
-/* TEAM LOGO */
 
 .team-logo {
     width: 55px;
@@ -283,8 +289,6 @@ header {
     transform: scale(1.08);
 }
 
-/* TEAM INFO */
-
 .team-info h4 {
     font-size: 21px;
 }
@@ -301,8 +305,6 @@ header {
     color: #c0b0b0;
     margin-top: 4px;
 }
-
-/* FOOTER */
 
 footer {
     position: relative;
@@ -363,16 +365,13 @@ footer {
 .icon a {
     width: 38px;
     height: 38px;
-
     display: grid;
     place-items: center;
-
     border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 50%;
-
     color: #e9e9ee;
     font-size: 14px;
-
+    text-decoration: none;
     transition: 0.18s;
 }
 

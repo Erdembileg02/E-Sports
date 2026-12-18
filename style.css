@@ -396,64 +396,6 @@ h1 {
     background-image: url(Dota_2.jpg);
 }
 
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
-
-    padding: 40px 6%;
-    background: #111;
-    border-top: 1px solid #333;
-    background-image: url(photo_6124971742238282629_y.jpg);
-}
-
-footer p {
-    color: #888;
-    font-size: 12px;
-}
-
-.socials {
-    display: flex;
-    gap: 20px;
-}
-
-.socials a {
-    color: white;
-    font-size: 22px;
-    transition: 0.3s;
-}
-
-.socials a:hover {
-    color: red;
-}
-
-.footer-links {
-    display: flex;
-    gap: 60px;
-}
-
-.footer-links div {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.footer-links h3 {
-    font-size: 14px;
-    margin-bottom: 5px;
-}
-
-.footer-links a {
-    color: #aaa;
-    text-decoration: none;
-    font-size: 12px;
-}
-
-.footer-links a:hover {
-    color: red;
-}
 header {
      display: flex;
      align-items: center;
@@ -559,7 +501,113 @@ header {
     transform: scale(1.05);
 }
 
+footer {
+    position: relative;
+    overflow: hidden;
+    margin-top: 0;
+    border-top: 1px solid var(--line-soft, rgba(255,255,255,.12));
+    background-color: var(--bg, #09090b);
+}
 
+.footer-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+}
+
+.footer-bg:not([src]) {
+    display: none;
+}
+
+.footer-inner {
+    position: relative;
+    z-index: 2;
+    max-width: var(--max, 1200px);
+    margin: 0 auto;
+    padding: 56px 24px 34px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 32px;
+}
+
+.con h2 {
+    color: white;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+}
+
+.con span {
+    color: red;
+}
+
+.icon {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.icon button {
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.icon a {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    color: #e9e9ee;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.18s;
+}
+
+.icon a:hover {
+    background: white;
+    border-color: white;
+    color: #1a1305;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.first,
+.second {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.links a {
+    font-size: 13.5px;
+    color: #d2d2db;
+    transition: color 0.18s;
+    text-decoration: none;
+}
+
+.first a:first-child,
+.second a:first-child {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted, #f1f1f3);
+}
+
+.links a:hover {
+    color: red;
+}
 /* tablet */
 @media (max-width: 992px) {
   header { 

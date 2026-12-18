@@ -145,14 +145,15 @@
     color: red;
 }
 
-.main-photo {
-    top: 0;
-}
+main { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; }
 
 .main-photo {
     position: relative;
     overflow: hidden;
-    height: 711px;
+    height: 100vh;
+    height: 100svh;
+    min-height: 680px;
+    width: 100%;
     background: #08080a;
 }
 
@@ -161,6 +162,7 @@
     inset: 0;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     animation: slide-fade 15s infinite;
 }
 
@@ -235,9 +237,9 @@
 .main-function {
     position: absolute;
     top: 55%;
-    left: 81%;
-    transform: translate(-50%, -50%);
-    width: 320px;
+    right: clamp(24px, 8vw, 120px);
+    transform: translateY(-50%);
+    width: min(320px, calc(100% - 32px));
     padding: 12px 18px;
 
     border: 1px solid red;
@@ -410,81 +412,14 @@
     background: #ff2929;
 }
 
-@media screen {
-    
-}
-
-
-/* tablet */
 @media (max-width: 992px) {
-    .header { 
-        flex-wrap: wrap; 
-        padding: 10px 20px; 
-    }
-
-    .logo,
-    .btn .login,
-    .toggle:checked~.search { 
-        margin-top: 0; 
-    }
-
-    .selections { 
-        order: 3; 
-        width: 100%; 
-        justify-content: center; 
-        margin-top: 8px; 
-    }
-
-    .main-photo { 
-        height: 100vh; 
-        min-height: 720px; 
-    }
-
-    .main-function { 
-        left: 50%; 
-        top: 55%; 
-    }
+    .main-photo { min-height: 720px; }
+    .main-function { right: 50%; transform: translate(50%, -50%); }
 }
 
 @media (max-width: 600px) {
-    .header { 
-        padding: 8px 14px; 
-    }
-    
-    .logo h2 { 
-        font-size: 17px; 
-    }
-
-    .selections { 
-        gap: 16px; 
-    }
-
-    .selections h2 { 
-        font-size: 13px; 
-    }
-
-    .toggle:checked~.search { 
-        width: 150px;
-     
-    }
-
-    .main-photo { 
-        min-height: 760px; 
-    }
-
-    .main-function { 
-        top: calc(50% + 45px); 
-        width: calc(100% - 32px); 
-        max-width: 340px; 
-    }
-
-    .email input,
-    .pass input { 
-        font-size: 16px; 
-    }
-
-    .registration button,
-    .google button { 
-        width: 100%; 
-    }
+    .main-photo { min-height: 760px; }
+    .main-function { top: 55%; width: calc(100% - 32px); max-width: 340px; padding: 18px; }
+    .email input, .pass input { font-size: 16px; }
+    .registration button, .google button { width: 100%; }
 }

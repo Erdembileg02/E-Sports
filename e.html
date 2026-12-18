@@ -5,35 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="e.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="rankings.css">
 </head>
 
 <body>
     <header>
-        <div class="logo">
-            <button>
-                <a href="#HOME">4<span><i class="fa-solid fa-eye"></i></span>4 N<span><i
-                            class="fa-solid fa-eye"></i></span>T</a>
-            </button>
+    <a class="brand" href="index.html" aria-label="404 Not Found home">
+        <span class="brand-number">404</span><span class="brand-name">NOT<span>FOUND</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="e.html">TEAMS &amp; PLAYERS</a>
+        <a href="tournament.html">TOURNAMENT</a>
+        <a href="index.html#about">ABOUT US</a>
+    </nav>
+    <div class="tomdiv">
+        <div class="Search">
+            <input type="checkbox" id="search-toggle">
+            <label for="search-toggle" class="search-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="search" class="search-input" placeholder="Search...">
         </div>
-        <nav class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="e.html">TEAMS & PLAYERS</a>
-            <a href="">TOURNAMENT</a>
-            <a href="#ABOUT ME">ABOUT ME</a>
-        </nav>
-        <div class="tomdiv">
-            <div class="Search">
-                <input type="checkbox" id="search-toggle">
-                <label for="search-toggle" class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </label>
-                <input type="text" class="search-input" placeholder="Search...">
-            </div>
-            <a href="#LOGIN" class="login">LOGIN</a>
-        </div>
-    </header>
+        <a href="login.html" class="login">LOGIN</a>
+    </div>
+</header>
 
     <main class="main">
         <section class="games">
@@ -57,7 +54,7 @@
             </button>
 
             <button class="game-card">
-                <a href="#">
+                <a href="dota.html">
                     <img src="https://tse4.mm.bing.net/th/id/OIP.UokKgFK5ZAruZkptS0VomQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="DOTA 2">
                 </a>
             </button>
@@ -205,8 +202,7 @@
     </main>
 
     <footer>
-        <img class="footer-bg"
-            src="https://github.com/Erdembileg02/E-Sports/blob/main/Bope_1920%D1%851080.jpg?raw=true">
+        <img class="footer-bg" src="Bope_1920х1080.jpg">
         <div class="footer-inner">
             <div class="con">
                 <h2>4 <span>0</span> 4 N <span>O</span> T</h2>
@@ -229,8 +225,8 @@
                 <div class="first">
                     <a href="#">QUICK LINKS</a>
                     <a href="index.html">HOME</a>
-                    <a href="#">TOURNAMENT</a>
-                    <a href="e.html">TEAM&PLAYERS</a>
+                    <a href="tournament.html">TOURNAMENT</a>
+                    <a href="e.html">TEAM&amp;PLAYERS</a>
                 </div>
                 <div class="second">
                     <a href="#">SUPPORT</a>

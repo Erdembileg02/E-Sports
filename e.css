@@ -5,9 +5,9 @@
 }
 
 body {
-    background-image: url("photo_2026-12-14_10-02-23.jpg");
+    background-image: url("teams%26players.jpg");
     background-color: black;
-    background-size: cover;
+    background-size: 100% 100vh;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -208,14 +208,12 @@ header {
 .team a {
     width: 100%;
     height: 91px;
-    background: #873638;
+    background: #5a2526;
     border-radius: 17px;
-
     display: flex;
     align-items: center;
     padding: 0 32px;
     gap: 32px;
-
     transition: 0.3s;
     text-decoration: none;
     color: white;
@@ -266,10 +264,9 @@ header {
 footer {
     position: relative;
     overflow: hidden;
-    margin-top: 64px;
-    border-top: 1px solid var(--line-soft);
-    /* Бүрэн өнгөтэй: main-ийн зураг энд орохгүй */
-    background-color: var(--bg);
+    margin-top: 0;
+    border-top: 1px solid var(--line-soft, rgba(255,255,255,.12));
+    background-color: var(--bg, #09090b);
 }
 
 .footer-bg {
@@ -280,16 +277,16 @@ footer {
     height: 100%;
     object-fit: cover;
     opacity: 0.35;
-  
 }
 
-
-
+.footer-bg:not([src]) {
+    display: none;
+}
 
 .footer-inner {
     position: relative;
     z-index: 2;
-    max-width: var(--max);
+    max-width: var(--max, 1200px);
     margin: 0 auto;
     padding: 56px 24px 34px;
     display: grid;
@@ -298,6 +295,7 @@ footer {
 }
 
 .con h2 {
+    color: white;
     font-size: 17px;
     font-weight: 900;
     letter-spacing: 0.04em;
@@ -328,6 +326,7 @@ footer {
     border-radius: 50%;
     color: #e9e9ee;
     font-size: 14px;
+    text-decoration: none;
     transition: 0.18s;
 }
 
@@ -354,6 +353,7 @@ footer {
     font-size: 13.5px;
     color: #d2d2db;
     transition: color 0.18s;
+    text-decoration: none;
 }
 
 .first a:first-child,
@@ -362,12 +362,13 @@ footer {
     font-weight: 700;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--muted);
+    color: var(--muted, #f1f1f3);
 }
 
 .links a:hover {
     color: red;
 }
+
 
 
 /* tablet */

@@ -5,41 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://kit.fontawesome.com/568b80700f.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <title>Esport
     </title>
+    <link rel="stylesheet" href="header.css">
 </head>
 <body>
     <header>
-    <a href="#HOME" class="logo">4<span>O</span>4 N<span>O</span>T</a>
-
-    <nav class="navbar">
-      <a href="index.html">HOME</a>
-      <a href="e.html">TEAMS & PLAYERS</a>
-      <a href="#">TOURNAMENT</a>
-      <a href="#ABOUT ME">ABOUT ME</a>
+    <a class="brand" href="index.html" aria-label="404 Not Found home">
+        <span class="brand-number">404</span><span class="brand-name">NOT<span>FOUND</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="e.html">TEAMS &amp; PLAYERS</a>
+        <a href="tournament.html">TOURNAMENT</a>
+        <a href="index.html#about">ABOUT US</a>
     </nav>
     <div class="tomdiv">
         <div class="Search">
             <input type="checkbox" id="search-toggle">
-            <label for="search-toggle" class="search-icon">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </label>
-            <input type="text" class="search-input" placeholder="Search..."> 
+            <label for="search-toggle" class="search-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="search" class="search-input" placeholder="Search...">
         </div>
         <a href="login.html" class="login">LOGIN</a>
     </div>
-  </header>
+</header>
  
 
   <main class="hero">
-    <!-- Songolt: radio tovchnuud (nuugdsan) -->
     <input type="radio" name="game" id="g1" checked>
     <input type="radio" name="game" id="g2">
     <input type="radio" name="game" id="g3">
     <input type="radio" name="game" id="g4">
     <div class="hero-bg" aria-hidden="true"></div>
-
-    <!-- 1 -->
     <section class="slide s1">
       <div class="copy">
         <h1>Counter-Strike 2</h1>
@@ -55,8 +53,6 @@
         <div class="bar">LOADING // COUNTER-STRIKE 2</div>
       </div>
     </section>
-
-    <!-- 2 -->
     <section class="slide s2">
       <div class="copy">
         <h1>Valorant</h1>
@@ -87,8 +83,6 @@
         <div class="bar">LOADING // MOBILE LEGENDS</div>
       </div>
     </section>
-
-    <!-- 4 -->
     <section class="slide s4">
       <div class="copy">
         <h1>Dota 2</h1>
@@ -104,16 +98,12 @@
         <div class="bar">LOADING // DOTA 2</div>
       </div>
     </section>
-
-    <!-- Slide tsegnuud -->
     <div class="dots">
       <label for="g1"></label>
       <label for="g2"></label>
       <label for="g3"></label>
       <label for="g4"></label>
     </div>
-
-    <!-- Togloomiin kartuud -->
     <div class="row">
       <label for="g1" data-n="№1"><span class="card-text">Counter-Strike 2<small>12 matches live</small></span><img src="csgo.jpeg" alt=""></label>
       <label for="g2" data-n="№2"><span class="card-text">Valorant<small>8 matches live</small></span><img src="valorant.jpeg" alt=""></label>
@@ -182,36 +172,42 @@
             </div>
         </section>
     </main>
-    <footer>
-        <div class="socials">
-            <a href="#"><i class="fa-brands fa-youtube"></i></a>
-            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
-            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#"><i class="fa-brands fa-discord"></i></a>
+     <footer>
+        <img class="footer-bg" src="Bope_1920х1080.jpg">
+        <div class="footer-inner">
+            <div class="con">
+                <h2>4 <span>0</span> 4 N <span>O</span> T</h2>
+                <div class="icon">
+                    <button>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </button>
+                    <button>
+                        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                    </button>
+                </div>
+            </div>
+            <div class="links">
+                <div class="first">
+                    <a href="#">QUICK LINKS</a>
+                    <a href="index.html">HOME</a>
+                    <a href="tournament.html">TOURNAMENT</a>
+                    <a href="e.html">TEAM&amp;PLAYERS</a>
+                </div>
+                <div class="second">
+                    <a href="#">SUPPORT</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">CONTACT</a>
+                    <a href="#">TERMS</a>
+                    <a href="#">PRIVACY</a>
+                </div>
+            </div>
         </div>
-        <p>@2026 404 NOT FOUND</p>
-    <div class="footer-links">
-        <div>
-            <img src="" alt="">
-        </div>
-        <div>
-            <h3>Quick links</h3>
-            <a href="index.html">Home</a>
-            <a href="t.html">Tournament</a>
-            <a href="e.html">Teams & Players</a>
-        </div>
-
-        <div>
-            <h3>Support</h3>
-            <a href="#">FAQ</a>
-            <a href="#">Contact</a>
-            <a href="#">Terms</a>
-            <a href="#">Privacy</a>
-        </div>
-    </div>
-
-
-
     </footer>
 </body>
 </html>

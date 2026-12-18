@@ -9,65 +9,53 @@
     <link rel="stylesheet" href="dota.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="rankings.css">
 </head>
 
 <body>
 
     <header>
-
-        <div class="logo">
-            <button>
-                <a href="#HOME">4<span><i class="fa-solid fa-eye"></i></span>4 N<span><i
-                            class="fa-solid fa-eye"></i></span>T</a>
-            </button>
+    <a class="brand" href="index.html" aria-label="404 Not Found home">
+        <span class="brand-number">404</span><span class="brand-name">NOT<span>FOUND</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="e.html">TEAMS & PLAYERS</a>
+        <a href="tournament.html">TOURNAMENT</a>
+        <a href="index.html#about">ABOUT US</a>
+    </nav>
+    <div class="tomdiv">
+        <div class="Search">
+            <input type="checkbox" id="search-toggle">
+            <label for="search-toggle" class="search-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="search" class="search-input" placeholder="Search...">
         </div>
-
-        <nav class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="e.html">TEAMS & PLAYERS</a>
-            <a href="#">TOURNAMENT</a>
-            <a href="#">ABOUT ME</a>
-        </nav>
-
-        <div class="tomdiv">
-
-            <div class="Search">
-                <input type="checkbox" id="search-toggle">
-
-                <label for="search-toggle" class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </label>
-
-                <input type="text" class="search-input" placeholder="Search...">
-            </div>
-
-            <a href="#LOGIN" class="login">LOGIN</a>
-
-        </div>
-
-    </header>
+        <a href="login.html" class="login">LOGIN</a>
+    </div>
+</header>
 
 
     <main class="main" id="HOME">
 
         <section class="games">
 
-            <div class="game-card">
+            <a class="game-card" href="e.html">
                 <img src="https://www.talkesport.com/wp-content/uploads/CS2-3.webp" alt="CS2">
-            </div>
+            </a>
 
-            <div class="game-card">
+            <a class="game-card" href="v.html">
                 <img src="https://cdn.gameleap.com/images/articles/art_gFmajVBhdE/feature/0.6x.webp" alt="VALORANT">
-            </div>
+            </a>
 
-            <div class="game-card">
+            <a class="game-card" href="mlbb.html">
                 <img src="https://images.genius.com/62bd77261bfe0f0fe810b0af897186a8.1000x1000x1.jpg" alt="MLBB">
-            </div>
+            </a>
 
-            <div class="game-card">
+            <a class="game-card" href="dota.html">
                 <img src="https://tse4.mm.bing.net/th/id/OIP.UokKgFK5ZAruZkptS0VomQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
                     alt="DOTA 2">
-            </div>
+            </a>
 
         </section>
 
@@ -80,7 +68,7 @@
 
             <div class="team-list">
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#1</h3>
                     <div class="team-logo">
                         <img src="https://gamepedia.cursecdn.com/dota2_gamepedia/thumb/4/4d/Team_logo_Team_Spirit.png/1200px-Team_logo_Team_Spirit.png"
@@ -93,7 +81,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#2</h3>
                     <div class="team-logo">
                         <img src="https://cdn.steamstatic.com/apps/dota2/teamlogos/2163.png" alt="Team Liquid">
@@ -105,7 +93,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#3</h3>
                     <div class="team-logo">
                         <img src="https://images.seeklogo.com/logo-png/55/2/team-falcons-logo-png_seeklogo-556288.png"
@@ -118,7 +106,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#4</h3>
                     <div class="team-logo">
                         <img src="https://esportskingdom.gg/wp-content/uploads/2024/06/gaimangladiators.png"
@@ -131,7 +119,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#5</h3>
                     <div class="team-logo">
                         <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/teamlogos/8255888.png"
@@ -144,7 +132,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#6</h3>
                     <div class="team-logo">
                         <img src="https://cdn.steamstatic.com/apps/dota2/teamlogos/2586976.png" alt="OG">
@@ -156,7 +144,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#7</h3>
                     <div class="team-logo">
                         <img src="https://brandlogos.net/wp-content/uploads/2014/12/paris-saint-germain-logo-768x768.png"
@@ -169,7 +157,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#8</h3>
                     <div class="team-logo">
                         <img src="https://img.championat.com/team/logo/16595241402091164708.png"
@@ -182,7 +170,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#9</h3>
                     <div class="team-logo">
                         <img src="https://prosettings.net/wp-content/uploads/xtreme-gaming.png" alt="Xtreme Gaming">
@@ -194,7 +182,7 @@
                 </div>
 
 
-                <div class="team">
+                <div class="team team-static">
                     <h3>#10</h3>
                     <div class="team-logo">
                         <img src="https://gamepedia.cursecdn.com/dota2_gamepedia/3/38/Team_icon_Team_Aster.png"
@@ -260,7 +248,7 @@
                 <div class="first">
                     <a href="#">QUICK LINKS</a>
                     <a href="index.html">HOME</a>
-                    <a href="#">TOURNAMENT</a>
+                    <a href="tournament.html">TOURNAMENT</a>
                     <a href="e.html">TEAMS & PLAYERS</a>
                 </div>
 

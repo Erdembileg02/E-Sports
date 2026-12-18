@@ -539,7 +539,6 @@ footer {
     overflow: hidden;
     margin-top: 64px;
     border-top: 1px solid var(--line-soft);
-    /* Бүрэн өнгөтэй: main-ийн зураг энд орохгүй */
     background-color: var(--bg);
 }
 
@@ -551,12 +550,10 @@ footer {
     height: 100%;
     object-fit: cover;
     opacity: 0.35;
-    /* Footer-ийн зураг дээд талаасаа бүдгэрч орж ирнэ */
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 55%, #000 100%);
     mask-image: linear-gradient(to bottom, transparent 0%, #000 55%, #000 100%);
 }
 
-/* Зураг олдоогүй бол хоосон хайрцгийг нууна */
 .footer-bg:not([src]) {
     display: none;
 }

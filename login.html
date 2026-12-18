@@ -35,40 +35,69 @@
             <div class="background-slide slide-three" aria-hidden="true"></div>
         </div>
         <div class="main-function">
+
             <div class="tses">
                 <h3><span>REGISTRATION</span> / LOGIN</h3>
             </div>
+
             <br>
-            <div class="email">
-                <h3><i class="fa-solid fa-envelope"></i>email</h3>
-                <input type="email" placeholder="enter your email">
-            </div>
+
+            <form id="registerForm">
+
+                <div class="email">
+                    <h3><i class="fa-solid fa-envelope"></i> email</h3>
+                    <input type="email" id="email"
+                        placeholder="enter your email" required>
+                </div>
+
+                <br>
+
+                <div class="pass">
+                    <h3><i class="fa-solid fa-lock"></i> password</h3>
+                    <input type="password" id="password"
+                        placeholder="********" required>
+                </div>
+
+                <br>
+
+                <div class="check">
+                    <input type="checkbox" id="terms">
+                    I am 18 year and i read and accept
+                    <br>
+                    <span>Terms and Conditions</span>
+                    and
+                    <span>Privacy Policy</span>
+                </div>
+
+                <br>
+
+                <div class="registration">
+                    <button type="submit">
+                        REGISTRATION
+                    </button>
+                </div>
+
+            </form>
+
+            <p id="message"></p>
+
             <br>
-            <div class="pass">
-                <h3><i class="fa-solid fa-lock"></i>password</h3>
-                <input type="password" placeholder="********">
-            </div>
-            <br>
-            <div class="check">
-                <input type="checkbox"> I am 18 year and i read and accept <br> <span>Terms and Conditions</span> and <span>Privacy Policy</span>
-            </div>
-            <br>
-            <div class="registration">
-                <button>
-                    <a href="#">REGISTRATION</a>
-                </button>
-            </div>
-            <br>
+
             <div class="or">
                 <hr> or <hr>
             </div>
+
             <br>
+
             <div class="google">
-                <button>
-                    <a href="#"><img src="Google_Favicon_2025.svg.webp" alt="">contiune with google</a>
+                <button type="button" id="googleLogin">
+                    <img src="Google_Favicon_2025.svg.webp" alt="">
+                    continue with google
                 </button>
             </div>
+
             <br>
+
         </div>
     </main>
 </body>

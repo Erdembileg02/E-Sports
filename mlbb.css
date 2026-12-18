@@ -16,9 +16,9 @@ html {
 }
 
 body {
-    background-image: url("photo_2026-12-14_10-02-23.jpg");
+    background-image: url("teams%26players.jpg");
     background-color: black;
-    background-size: cover;
+    background-size: 100% 100vh;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -216,7 +216,7 @@ header {
 .team a {
     width: 100%;
     min-height: 91px;
-    background: #873638;
+    background: #5a2526;
     border-radius: 17px;
     display: flex;
     align-items: center;
@@ -330,6 +330,7 @@ footer {
     color: #e9e9ee;
     font-size: 14px;
     transition: 0.18s;
+    text-decoration: none;
 }
 
 .icon a:hover {

@@ -5,35 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="v.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="rankings.css">
 </head>
 
 <body>
     <header>
-        <div class="logo">
-            <button>
-                <a href="#HOME">4<span><i class="fa-solid fa-eye"></i></span>4 N<span><i
-                            class="fa-solid fa-eye"></i></span>T</a>
-            </button>
+    <a class="brand" href="index.html" aria-label="404 Not Found home">
+        <span class="brand-number">404</span><span class="brand-name">NOT<span>FOUND</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="e.html">TEAMS &amp; PLAYERS</a>
+        <a href="tournament.html">TOURNAMENT</a>
+        <a href="index.html#about">ABOUT US</a>
+    </nav>
+    <div class="tomdiv">
+        <div class="Search">
+            <input type="checkbox" id="search-toggle">
+            <label for="search-toggle" class="search-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="search" class="search-input" placeholder="Search...">
         </div>
-        <nav class="navbar">
-            <a href="index.html">HOME</a>
-            <a href="e.html">TEAMS & PLAYERS</a>
-            <a href="#">TOURNAMENT</a>
-            <a href="#">ABOUT ME</a>
-        </nav>
-        <div class="tomdiv">
-            <div class="Search">
-                <input type="checkbox" id="search-toggle">
-                <label for="search-toggle" class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </label>
-                <input type="text" class="search-input" placeholder="Search...">
-            </div>
-            <a href="#LOGIN" class="login">LOGIN</a>
-        </div>
-    </header>
+        <a href="login.html" class="login">LOGIN</a>
+    </div>
+</header>
 
     <main class="main">
         <section class="games">
@@ -57,7 +54,7 @@
             </button>
             
             <button class="game-card">
-                <a href="#">
+                <a href="dota.html">
                     <img src="https://tse4.mm.bing.net/th/id/OIP.UokKgFK5ZAruZkptS0VomQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
                         alt="DOTA 2">
                 </a>
@@ -68,137 +65,136 @@
         <section class="ranking">
 
             <h2 class="ranking-title">
-                VALORANT Champions 2026 <span>Final standings</span>
+                VALORANT <span>World Rankings</span> on October 18, 2026
             </h2>
-
             <div class="team-list">
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#1</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">LOUD</div>
+                            <img src="https://static.lolesports.com/teams/1644060140569_LOUDGreen.png" alt="LOUD logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>LOUD <span>($1,000,000)</span></h4>
-                            <p>Americas•World Champion</p>
+                            <h4>LOUD <span>(1548 points)</span></h4>
+                            <p>lukxo • Darker • erde • tkzin • DaviH</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#2</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">VIT</div>
+                            <img src="https://static.lolesports.com/teams/1722030793680_VITALITY_YELLOW.png" alt="Team Vitality logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>Team Vitality <span>($400,000)</span></h4>
-                            <p>EMEA•Runner-up</p>
+                            <h4>Team Vitality <span>(1504 points)</span></h4>
+                            <p>Derke • Sayonara • Chronicle • Jamppi • PROFEK</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#3</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">100T</div>
+                            <img src="https://static.lolesports.com/teams/1644148043034_Leviatncolor.png" alt="Leviatán Esports logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>100 Thieves <span>($250,000)</span></h4>
-                            <p>Americas•3rd place</p>
+                            <h4>Leviatán Esports <span>(1495 points)</span></h4>
+                            <p>kiNgg • Sato • blowz • Neon • spike</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#4</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">G2</div>
+                            <img src="https://static.lolesports.com/teams/1644966311613_100TVAL.png" alt="100 Thieves logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>G2 Esports <span>($130,000)</span></h4>
-                            <p>Americas•4th place</p>
+                            <h4>100 Thieves <span>(1487 points)</span></h4>
+                            <p>Asuna • Cryocells • Timotino • vora • bang</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#5</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">T1</div>
+                            <img src="https://static.lolesports.com/teams/1675329807714_G2-Esports-Logo1.png" alt="G2 Esports logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>T1 <span>($85,000)</span></h4>
-                            <p>Pacific•5th-6th place</p>
+                            <h4>G2 Esports <span>(1417 points)</span></h4>
+                            <p>trent • valyn • leaf • jawgemo • BABYBAY</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#6</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">NRG</div>
+                            <img src="https://static.lolesports.com/teams/1731490666442_NRGWHT.png" alt="NRG logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>NRG <span>($85,000)</span></h4>
-                            <p>Americas•5th-6th place</p>
+                            <h4>NRG <span>(1416 points)</span></h4>
+                            <p>Ethan • mada • brawk • skuba • keiko</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#7</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">NS</div>
+                            <img src="https://static.lolesports.com/teams/1677137854820_GERedandBlue-WhiteBG.png" alt="Global Esports logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>Nongshim RedForce <span>($50,000)</span></h4>
-                            <p>Pacific•7th-8th place</p>
+                            <h4>Global Esports <span>(1398 points)</span></h4>
+                            <p>Autumn • Kr1stal • PatMen • UdoTan • xavi8k</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#8</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">PRX</div>
+                            <img src="https://static.lolesports.com/teams/1630018120582_paper-rex-2021.png" alt="Paper Rex logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>Paper Rex <span>($50,000)</span></h4>
-                            <p>Pacific•7th-8th place</p>
+                            <h4>Paper Rex <span>(1384 points)</span></h4>
+                            <p>D4V41 • f0rsakeN • Jinggg • Something • Invy</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#9</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">TL</div>
+                            <img src="https://static.lolesports.com/teams/1651626649157_download1.png" alt="Karmine Corp logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>Team Liquid <span>($30,000)</span></h4>
-                            <p>EMEA•9th-12th place</p>
+                            <h4>Karmine Corp <span>(1379 points)</span></h4>
+                            <p>Avez • SUYGETSU • dos9 • LewN • N4RRATE</p>
                         </div>
                     </a>
                 </div>
 
                 <div class="team">
-                    <a href="">
+                    <a href="v.html#TEAMS">
                         <h3>#10</h3>
                         <div class="team-logo">
-                            <div class="logo-badge">KC</div>
+                            <img src="https://static.lolesports.com/teams/1674219422693_NS_.png" alt="Nongshim RedForce logo" loading="lazy">
                         </div>
                         <div class="team-info">
-                            <h4>Karmine Corp <span>($30,000)</span></h4>
-                            <p>EMEA•9th-12th place</p>
+                            <h4>Nongshim RedForce <span>(1374 points)</span></h4>
+                            <p>Xross • Dambi • Francis • Ivy • Rb</p>
                         </div>
                     </a>
                 </div>
@@ -234,7 +230,7 @@
                 <div class="first">
                     <a href="#">QUICK LINKS</a>
                     <a href="index.html">HOME</a>
-                    <a href="t.html">TOURNAMENT</a>
+                    <a href="tournament.html">TOURNAMENT</a>
                     <a href="e.html">TEAM&PLAYERS</a>
                 </div>
                 <div class="second">

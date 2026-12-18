@@ -7,48 +7,30 @@
     <link rel="stylesheet" href="vitality.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <title>The Vitality</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
 </head>
 
 <body>
-    <header class="header">
-        <div class="logo">
-            <button>
-                <a href="#">
-                    <h2>4 <span><i class="fa-solid fa-eye"></i></span> 4 N <span><i class="fa-solid fa-eye"></i></span>
-                        T
-                    </h2>
-                </a>
-            </button>
+    <header>
+    <a class="brand" href="index.html" aria-label="404 Not Found home">
+        <span class="brand-number">404</span><span class="brand-name">NOT<span>FOUND</span></span>
+    </a>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="e.html">TEAMS &amp; PLAYERS</a>
+        <a href="tournament.html">TOURNAMENT</a>
+        <a href="index.html#about">ABOUT US</a>
+    </nav>
+    <div class="tomdiv">
+        <div class="Search">
+            <input type="checkbox" id="search-toggle">
+            <label for="search-toggle" class="search-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            <input type="search" class="search-input" placeholder="Search...">
         </div>
-        <div class="selections">
-            <button>
-                <a href="#">
-                    <h2>HOME</h2>
-                </a>
-            </button>
-            <button>
-                <a href="">
-                    <h2>TEAMS & PLAYERS</h2>
-                </a>
-            </button>
-            <button>
-                <a href="#">
-                    <h2>TOURNAMENT</h2>
-                </a>
-            </button>
-        </div>
-        <div class="btn">
-            <input type="checkbox" id="search-toggle" class="toggle">
-            <label for="search-toggle" class="logo"><i class="fa-solid fa-magnifying-glass"></i></label>
-
-            <form class="search" role="search">
-                <input type="search" name="q" placeholder="Search..." aria-label="Хайх">
-            </form>
-            <button class="login">
-                <a href="#">LOGIN</a>
-            </button>
-        </div>
-    </header>
+        <a href="login.html" class="login">LOGIN</a>
+    </div>
+</header>
     <main>
         <div class="main-photo">
             <img src="f9de983a0fa1cc2425652d7c4d7268c9b155c87d2cb35837c5276ea583.webp" alt="Vitality">
@@ -169,31 +151,23 @@
         </div>
     </main>
     <footer>
-        <img class="footer-bg" src="Bope_1920х1080.jpg">
+        <img class="footer-bg" src="https://github.com/Erdembileg02/E-Sports/blob/main/Bope_1920%D1%851080.jpg?raw=true" alt="">
         <div class="footer-inner">
             <div class="con">
                 <h2>4 <span>0</span> 4 N <span>O</span> T</h2>
                 <div class="icon">
-                    <button>
-                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                    </button>
-                    <button>
-                        <a href="#" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a>
-                    </button>
-                    <button>
-                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    </button>
-                    <button>
-                        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
-                    </button>
+                    <button><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></button>
+                    <button><a href="#" aria-label="X"><i class="fa-brands fa-square-x-twitter"></i></a></button>
+                    <button><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></button>
+                    <button><a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a></button>
                 </div>
             </div>
             <div class="links">
                 <div class="first">
                     <a href="#">QUICK LINKS</a>
-                    <a href="#">HOME</a>
-                    <a href="#">TOURNAMENT</a>
-                    <a href="#">TEAM&PLAYERS</a>
+                    <a href="index.html">HOME</a>
+                    <a href="tournament.html">TOURNAMENT</a>
+                    <a href="e.html">TEAM&amp;PLAYERS</a>
                 </div>
                 <div class="second">
                     <a href="#">SUPPORT</a>

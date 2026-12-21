@@ -386,16 +386,16 @@ h1 {
     font-size: 12px;
 }
 .cs{
-    background-image: url(csgo.jpeg);
+    background-image: url("counter 2.jpg");
 }
 .vl{
-    background-image: url(valorant.jpeg);
+    background-image: url("valorant(2).jpg");
 }
 .ml{
-    background-image: url(ML.png);
+    background-image: url("mlbb hero.jpg");
 }
 .dota{
-    background-image: url(Dota_2.jpg);
+    background-image: url("Dota_2_Banner_3eb70915ea.webp");
 }
 
 header {

@@ -105,10 +105,10 @@
       <label for="g4"></label>
     </div>
     <div class="row">
-      <label for="g1" data-n="№1"><span class="card-text">Counter-Strike 2<small>12 matches live</small></span><img src="csgo.jpeg" alt=""></label>
+      <label for="g1" data-n="№1"><span class="card-text">Counter-Strike 2<small>12 matches live</small></span><img src="csgo d.jpeg" alt="Counter-Strike 2"></label>
       <label for="g2" data-n="№2"><span class="card-text">Valorant<small>8 matches live</small></span><img src="valorant.jpeg" alt=""></label>
       <label for="g3" data-n="№3"><span class="card-text">Mobile Legends<small>15 matches live</small></span><img src="ML.png" alt=""></label>
-      <label for="g4" data-n="№4"><span class="card-text">Dota 2<small>6 matches live</small></span><img src="Dota_2.jpg" alt=""></label>
+      <label for="g4" data-n="№4"><span class="card-text">Dota 2<small>6 matches live</small></span><img src="dota2 d.jpeg" alt="Dota 2"></label>
     </div>
   </main>
         <section>
@@ -209,5 +209,15 @@
             </div>
         </div>
     </footer>
+    <script>
+      const gameSlides = [...document.querySelectorAll('.hero input[name="game"]')];
+
+      if (gameSlides.length > 1) {
+        window.setInterval(() => {
+          const currentIndex = gameSlides.findIndex((slide) => slide.checked);
+          gameSlides[(currentIndex + 1) % gameSlides.length].checked = true;
+        }, 5000);
+      }
+    </script>
 </body>
 </html>
